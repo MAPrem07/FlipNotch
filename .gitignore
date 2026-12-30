@@ -1,0 +1,4 @@
+dist/
+*.exe
+*.dmg
+__pycache__/
